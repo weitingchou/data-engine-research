@@ -13,3 +13,9 @@
 [submodule "duckdb/duckdb"]
 	path = duckdb/duckdb
 	url = https://github.com/duckdb/duckdb.git
+[submodule "polars/polars"]
+	path = polars/polars
+	url = https://github.com/pola-rs/polars.git
+[submodule "presto/presto"]
+	path = presto/presto
+	url = https://github.com/prestodb/presto.git
