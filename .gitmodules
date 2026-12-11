@@ -10,3 +10,6 @@
 [submodule "comet/datafusion-comet"]
 	path = comet/datafusion-comet
 	url = https://github.com/apache/datafusion-comet.git
+[submodule "duckdb/duckdb"]
+	path = duckdb/duckdb
+	url = https://github.com/duckdb/duckdb.git
